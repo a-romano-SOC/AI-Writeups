@@ -3,7 +3,7 @@
 
 Hands-on security investigations, focused on log analysis, SIEM and incident response.
 
-I'm a technology teacher with a background in school IT support (networks, Wi-Fi, cabling and hardware across 30+ schools), now moving into cybersecurity. I use this repository to document how I investigate: what I looked for, what I found and what I would recommend. I'll try to both explain the process and the steps to recreate the project in case you are interested in the details, but it is not necesary.
+I'm a technology teacher with a background in school IT support (networks, Wi-Fi, cabling and hardware across 30+ schools), now moving into cybersecurity and AI. I use this repository to document how I investigate: what I looked for, what I found and what I would recommend. I'll try to both explain the process and the steps to recreate the project in case you are interested in the details, but it is not necessary.
 
 ## Investigations
 
