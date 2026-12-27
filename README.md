@@ -9,7 +9,7 @@ I'm a technology teacher with a background in school IT support (networks, Wi-Fi
 
 | Investigation | Platform | Focus | Tools | Status |
 | --- | --- | --- | --- | --- |
-| [AI Chatbot in Local AI](https://github.com/a-romano-SOC/SOC-Writeups/tree/main/incident-handling-splunk) | Home Lab | Local AI Setup, Connection to workflows, Creation and tunning of ChatBot | N8N, Ollama, ngrok | Completed |
+| [AI Chatbot in Local AI](https://github.com/a-romano-SOC/AI-Writeups/tree/main/n8n-localAI) | Home Lab | Local AI Setup, Connection to workflows, Creation and tunning of ChatBot | N8N, Ollama, ngrok | Completed |
 
 
 ## How each write-up is organized
